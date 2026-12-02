@@ -1,0 +1,5 @@
+ Understanding Inflation Through Household Spending Patterns
+
+This project uses PyQt to develop a personal inflation calculator using inflation data across different income groups and geographic regions. Users will enter their household budget to calculate their estimated personal inflation rate based on their spending patterns.
+
+https://github.com/Claudettaclaus/giscX317_lab12
