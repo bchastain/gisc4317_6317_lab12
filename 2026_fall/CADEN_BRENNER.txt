@@ -1,0 +1,1 @@
+My final project is to use Spotify web api to create spotify playlists based on genre that last a certain time
