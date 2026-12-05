@@ -1,0 +1,4 @@
+Project Idea: Texas Electric Vehicle (EV) Dashboard
+
+This project explores the geographic distribution and growth of electric vehicle registrations across Texas counties from 2018 to 2025.
+It compares BEV and PHEV adoption across manufacturers and vehicle models and examines the relationship between vehicle energy efficiency (MPGe) and EV registrations to identify patterns in the Texas EV market.
