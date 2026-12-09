@@ -1,0 +1,8 @@
+Whiskipedia: Recipe storage + Finder Application 
+
+This application acts as a digital cookbook that lets users 
+save, organize, and search recipes entered manually or imported from URLs. 
+Built for kitchen use on a laptop, it also displays nutrition facts, 
+and displays nearby US grocery stores.
+
+https://github.com/ashram15/gisc4317_whiskipedia
